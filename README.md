@@ -39,6 +39,20 @@ github xornorik/SVPinView
 - Add github `xornorik/SVPinView` to your Cartfile
 - Run carthage update
 - Drag and drop SVPinView.framework from /Carthage/Build/iOS/ to Linked frameworks and libraries in Xcode (Project>Target>General>Linked frameworks and libraries)
+
+### Swift Package Manager
+
+In Xcode, choose File > Add Package Dependencies… and enter:
+
+```
+https://github.com/xornorik/SVPinView
+```
+
+Or add it to the `dependencies` of your `Package.swift`:
+
+```swift
+.package(url: "https://github.com/xornorik/SVPinView", from: "1.0.12")
+```
 - Add new run script (Project>Target>Build Phases>+> New run script phase) /usr/local/bin/carthage copy-frameworks
 - Add Input files $(SRCROOT)/Carthage/Build/iOS/SVPinView.framework
 
